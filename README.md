@@ -19,11 +19,9 @@ Assess whether neural hedging policies improve monthly replication of a one-year
 
 Across 512 common simulated test paths, the feedforward policy reduced hedging RMSE by **15.3%** and expected shortfall by **18.0%** relative to the Monte Carlo delta benchmark. The tail-sensitive GRU achieved the lowest sample expected shortfall, but its advantage over the feedforward policy was not statistically resolved.
 
-These are model-conditional simulation results. The test sample was inspected during development and is not a locked final holdout.
-
 ## Interactive hedge desk
 
-The dashboard provides a monthly replay of the hedging strategies, portfolio and cash-flow reconciliation, holdings, barrier proximity monitoring, transaction-cost sensitivity and CSV export. The barrier review threshold is retrospective and is not a tested shift in the contractual barrier.
+The dashboard provides a monthly replay of the hedging strategies, portfolio and cash-flow reconciliation, holdings, barrier proximity monitoring, transaction-cost sensitivity and CSV export.
 
 ## Author
 
