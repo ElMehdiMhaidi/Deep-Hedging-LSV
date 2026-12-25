@@ -10,6 +10,17 @@
 
 Assess whether neural hedging policies improve monthly replication of a one-year worst-of down-and-out call on the S&P 500, Nasdaq-100 and Russell 2000, under proportional transaction costs and daily barrier monitoring.
 
+## Data Sources and Characteristics
+
+Market data were extracted from Bloomberg on 16 November 2026 and cover three US equity indices: S&P 500 (SPX), Nasdaq-100 (NDX) and Russell 2000 (RUT).
+
+- **Historical prices:** ten years of daily observations, from November 2016 to November 2026 (2,513 observations per index).
+- **Options data:** 1,943 option observations across multiple strikes and six maturities (1M, 3M, 6M, 9M, 1Y and 2Y).
+- **Volatility indices:** VIX, VXN and RVX.
+- **Interest rates:** USD SOFR data.
+
+The dataset supports volatility surface construction, volatility models calibration, correlation regime estimation, historical drift estimation and risk-neutral pricing.
+
 ## Methodology
 
 - **Market model:** correlated local stochastic volatility (LSV), calibrated to index option prices using Heston, SVI, Dupire and particle-based leverage calibration.
