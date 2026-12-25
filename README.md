@@ -2,6 +2,8 @@
 
 **Worst-of barrier options on U.S. equity indices**
 
+https://elmehdimhaidi.github.io/Deep-Hedging-LSV/
+
 [**Research Paper**](https://elmehdimhaidi.github.io/Deep-Hedging-LSV/research-paper.html) · [**Interactive Hedge Desk**](https://elmehdimhaidi.github.io/Deep-Hedging-LSV/hedge-desk.html)
 
 ## Research objective
